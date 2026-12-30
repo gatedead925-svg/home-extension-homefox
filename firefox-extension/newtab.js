@@ -11,8 +11,16 @@
   // === Загрузка конфигурации ===
   async function loadConfig() {
     try {
-      const response = await fetch('config.json');
-      config = await response.json();
+      // Загружаем основной конфиг и закладки параллельно
+      const [configResponse, bookmarksResponse] = await Promise.all([
+        fetch('config.json'),
+        fetch('bookmarks.json')
+      ]);
+      
+      config = await configResponse.json();
+      const bookmarksData = await bookmarksResponse.json();
+      config.bookmarks = bookmarksData.bookmarks || [];
+      
       init();
     } catch (error) {
       console.error('Ошибка загрузки конфигурации:', error);
@@ -110,6 +118,11 @@
     const container = document.getElementById('bookmarks-categories');
     const bookmarks = config.bookmarks || [];
     
+    if (bookmarks.length === 0) {
+      container.innerHTML = '<div style="color: #666; text-align: center; padding: 20px;">Нет закладок. Добавьте их в bookmarks.json</div>';
+      return;
+    }
+    
     // Группируем по категориям
     const categories = {};
     bookmarks.forEach(bookmark => {
@@ -138,10 +151,10 @@
         item.target = '_blank';
         item.rel = 'noopener noreferrer';
         
-        // Иконка
+        // Иконка — локальный файл из icons/bookmarks/
         const icon = document.createElement('img');
         icon.className = 'bookmark-icon';
-        icon.src = bookmark.icon || getDefaultIcon(bookmark.url);
+        icon.src = resolveIconPath(bookmark.icon, bookmark.url);
         icon.alt = bookmark.title;
         icon.onerror = function() {
           this.src = getFallbackIcon();
@@ -160,6 +173,34 @@
       catDiv.appendChild(grid);
       container.appendChild(catDiv);
     });
+  }
+
+  /**
+   * Разрешает путь к иконке.
+   * Поддерживает:
+   * - Локальные пути: "icons/bookmarks/my-icon.svg"
+   * - Внешние URL: "https://example.com/icon.png"
+   * - Data URI: "data:image/png;base64,..."
+   * - Пустое значение — fallback (favicon сайта)
+   */
+  function resolveIconPath(icon, url) {
+    // Если иконка не указана — пробуем favicon сайта
+    if (!icon || icon.trim() === '') {
+      return getDefaultIcon(url);
+    }
+    
+    // Если это data URI — возвращаем как есть
+    if (icon.startsWith('data:')) {
+      return icon;
+    }
+    
+    // Если это внешний URL — возвращаем как есть
+    if (icon.startsWith('http://') || icon.startsWith('https://')) {
+      return icon;
+    }
+    
+    // Локальный путь — возвращаем как есть (относительно корня расширения)
+    return icon;
   }
 
   function getDefaultIcon(url) {

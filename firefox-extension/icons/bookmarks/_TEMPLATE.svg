@@ -1,0 +1,33 @@
+<!--
+  ═══════════════════════════════════════════════════════
+  ШАБЛОН ИКОНКИ ДЛЯ ЗАКЛАДКИ
+  ═══════════════════════════════════════════════════════
+  
+  Как использовать:
+  1. Скопируйте этот файл
+  2. Переименуйте (например: mysite.svg)
+  3. Положите в папку icons/bookmarks/
+  4. В bookmarks.json укажите: "icon": "icons/bookmarks/mysite.svg"
+  
+  Рекомендуемый размер: 32x32 px
+  Формат: SVG (можно PNG/JPG)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Фон (закруглённый квадрат) -->
+  <rect width="32" height="32" rx="6" fill="#3498db"/>
+  
+  <!-- Текст или символ по центру -->
+  <text x="16" y="22" 
+        font-family="Arial, sans-serif" 
+        font-size="16" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle">
+    M
+  </text>
+  
+  <!-- 
+    Вместо текста можно вставить любой SVG-путь:
+    <path d="M8 8 L24 8 L24 24 L8 24 Z" fill="white"/>
+  -->
+</svg>

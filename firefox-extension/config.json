@@ -1,0 +1,29 @@
+{
+  "weather": {
+    "city": "Moscow",
+    "units": "metric",
+    "lang": "ru"
+  },
+  "rss": [
+    {
+      "title": "Habr",
+      "url": "https://habr.com/ru/rss/all/all/?fl=ru",
+      "icon": "icons/bookmarks/habr.svg"
+    },
+    {
+      "title": "RSS.com News",
+      "url": "https://www.rss.com/feed/",
+      "icon": ""
+    }
+  ],
+  "settings": {
+    "showClock": true,
+    "showDate": true,
+    "showWeather": true,
+    "showRSS": true,
+    "showBookmarks": true,
+    "greeting": "Добро пожаловать!",
+    "backgroundType": "gradient",
+    "backgroundGradient": "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "bookmarks": [
+    {
+      "title": "Google",
+      "url": "https://google.com",
+      "icon": "icons/bookmarks/google.svg",
+      "category": "Поиск"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com",
+      "icon": "icons/bookmarks/github.svg",
+      "category": "Разработка"
+    },
+    {
+      "title": "YouTube",
+      "url": "https://youtube.com",
+      "icon": "icons/bookmarks/youtube.svg",
+      "category": "Развлечения"
+    },
+    {
+      "title": "Habr",
+      "url": "https://habr.com",
+      "icon": "icons/bookmarks/habr.svg",
+      "category": "Новости"
+    },
+    {
+      "title": "Stack Overflow",
+      "url": "https://stackoverflow.com",
+      "icon": "icons/bookmarks/stackoverflow.svg",
+      "category": "Разработка"
+    },
+    {
+      "title": "Reddit",
+      "url": "https://reddit.com",
+      "icon": "icons/bookmarks/reddit.svg",
+      "category": "Развлечения"
+    },
+
+    {
+      "title": "═══ ШАБЛОН (скопируйте блок ниже для новой закладки) ═══",
+      "url": "https://example.com",
+      "icon": "icons/bookmarks/_TEMPLATE.svg",
+      "category": "Моя категория"
+    }
+  ]
+}

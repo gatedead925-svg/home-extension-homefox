@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новая вкладка</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Greeting -->
+    <header class="greeting-section">
+      <h1 id="greeting-text"></h1>
+      <div id="datetime">
+        <div id="clock"></div>
+        <div id="date"></div>
+      </div>
+    </header>
+
+    <!-- Weather Widget -->
+    <section id="weather-widget" class="widget">
+      <div class="widget-header">
+        <span class="widget-icon">🌤️</span>
+        <span>Погода</span>
+      </div>
+      <div id="weather-content" class="widget-content">
+        <div class="weather-loading">Загрузка...</div>
+      </div>
+    </section>
+
+    <!-- Bookmarks -->
+    <section id="bookmarks-section" class="widget">
+      <div class="widget-header">
+        <span class="widget-icon">🔖</span>
+        <span>Закладки</span>
+      </div>
+      <div id="bookmarks-categories"></div>
+    </section>
+
+    <!-- Search -->
+    <section id="search-section" class="widget">
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Поиск в Google..." autocomplete="off">
+        <button id="search-btn">🔍</button>
+      </div>
+    </section>
+
+    <!-- RSS Feed -->
+    <section id="rss-section" class="widget">
+      <div class="widget-header">
+        <span class="widget-icon">📰</span>
+        <span>RSS Лента</span>
+      </div>
+      <div id="rss-tabs"></div>
+      <div id="rss-content" class="widget-content">
+        <div class="rss-loading">Загрузка...</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

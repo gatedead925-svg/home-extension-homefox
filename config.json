@@ -1,0 +1,67 @@
+{
+  "bookmarks": [
+    {
+      "title": "Google",
+      "url": "https://google.com",
+      "icon": "https://www.google.com/favicon.ico",
+      "category": "Поиск"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com",
+      "icon": "https://github.com/favicon.ico",
+      "category": "Разработка"
+    },
+    {
+      "title": "YouTube",
+      "url": "https://youtube.com",
+      "icon": "https://youtube.com/favicon.ico",
+      "category": "Развлечения"
+    },
+    {
+      "title": "Habr",
+      "url": "https://habr.com",
+      "icon": "https://habr.com/favicon.ico",
+      "category": "Новости"
+    },
+    {
+      "title": "Stack Overflow",
+      "url": "https://stackoverflow.com",
+      "icon": "https://stackoverflow.com/favicon.ico",
+      "category": "Разработка"
+    },
+    {
+      "title": "Reddit",
+      "url": "https://reddit.com",
+      "icon": "https://reddit.com/favicon.ico",
+      "category": "Развлечения"
+    }
+  ],
+  "weather": {
+    "city": "Moscow",
+    "units": "metric",
+    "lang": "ru"
+  },
+  "rss": [
+    {
+      "title": "Habr",
+      "url": "https://habr.com/ru/rss/all/all/?fl=ru",
+      "icon": "https://habr.com/favicon.ico"
+    },
+    {
+      "title": "RSS.com News",
+      "url": "https://www.rss.com/feed/",
+      "icon": ""
+    }
+  ],
+  "settings": {
+    "showClock": true,
+    "showDate": true,
+    "showWeather": true,
+    "showRSS": true,
+    "showBookmarks": true,
+    "greeting": "Добро пожаловать!",
+    "backgroundType": "gradient",
+    "backgroundGradient": "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)"
+  }
+}
